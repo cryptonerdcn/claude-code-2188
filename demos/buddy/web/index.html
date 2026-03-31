@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Claude Code Buddy TUI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <p class="title">Claude Code Buddy</p>
+      <section class="frame">
+        <div class="frame-bar">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          <div class="frame-label">Browser TUI Preview</div>
+        </div>
+        <pre class="terminal" data-terminal></pre>
+        <div class="controls">
+          <button data-action="framePrev"><strong>Prev Frame</strong><span>ArrowLeft</span></button>
+          <button data-action="frameNext"><strong>Next Frame</strong><span>ArrowRight</span></button>
+          <button data-action="speak"><strong>Speak</strong><span>s</span></button>
+          <button data-action="pet"><strong>Pet</strong><span>p</span></button>
+          <button data-action="toggleFocus"><strong>Focus</strong><span>f</span></button>
+          <button data-action="toggleTeaser"><strong>Teaser</strong><span>b</span></button>
+          <button data-action="reroll"><strong>Reroll</strong><span>n</span></button>
+        </div>
+        <div class="status" data-status></div>
+      </section>
+      <footer class="footer">
+        <a
+          href="https://x.com/cryptonerdcn"
+          target="_blank"
+          rel="noreferrer"
+        >
+          X / @cryptonerdcn
+        </a>
+        <a
+          href="https://github.com/cryptonerdcn/claude-code-2188"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub / claude-code-2188
+        </a>
+      </footer>
+    </main>
+    <script type="module" src="./main.mjs"></script>
+  </body>
+  </html>

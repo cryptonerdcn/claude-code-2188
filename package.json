@@ -1,0 +1,9 @@
+{
+  "name": "claude-code-2188-upload",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "buddy:tui": "node demos/buddy/terminal/cli.mjs",
+    "test:buddy": "node --test demos/buddy/terminal/core.test.mjs demos/buddy/web/controller.test.mjs demos/buddy/web/page.test.mjs"
+  }
+}
