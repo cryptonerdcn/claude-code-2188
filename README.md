@@ -1,3 +1,3 @@
-# Claude Code 2.1.88 Reverse-Engineered Sources
+# Claude Code 2.1.88 Source Snapshot
 
-A source map-based reverse-engineering dump of `@anthropic-ai/claude-code` v2.1.88, including restored internal source files, selected dependency sources, and a CLI main-chain analysis report.
+A collected source snapshot for `@anthropic-ai/claude-code` v2.1.88, including package source files, selected dependency sources, and a CLI main-chain analysis report.

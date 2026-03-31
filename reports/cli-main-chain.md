@@ -6,14 +6,14 @@
 - Bundle size: 13,047,043 bytes
 - Sourcemap size: 59,766,257 bytes
 - Total sourcemap sources: 4756
-- Restored own-package sources: 1902/1902
-- Restored whitelisted dependency sources: 232
-- Whitelisted dependency packages written: `@commander-js/extra-typings`, `chalk`, `lodash-es`
+- Included package source files: 1902/1902
+- Included selected dependency source files: 232
+- Selected dependency packages included: `@commander-js/extra-typings`, `chalk`, `lodash-es`
 
 ## 启动入口
 - 启动主链路从 `src/entrypoints/cli.tsx` 进入，再延迟加载 `src/main.tsx`，因此 CLI 引导和完整 UI/agent 逻辑被明确分层。
 - `src/entrypoints/cli.tsx` 在顶层先处理环境变量和若干快速分支，避免为简单命令加载整套模块图。
-- 当前恢复树中的锚点文件：
+- 当前文件集中的锚点文件：
   - `src/entrypoints/cli.tsx`
   - `src/main.tsx`
   - `src/entrypoints/init.ts`
@@ -32,7 +32,7 @@
 - `src/context.ts` 的代表性导入： `./bootstrap/state.js`, `./constants/common.js`, `./utils/claudemd.js`, `./utils/diagLogs.js`, `./utils/envUtils.js`, `./utils/execFileNoThrow.js`, `./utils/git.js`, `./utils/gitSettings.js`, `./utils/log.js`, `bun:bundle`
 
 ## 命令注册层
-- 恢复到的命令源码按一级命名空间统计，当前最显著的命令目录如下：
+- 当前文件集中的命令源码按一级命名空间统计，当前最显著的命令目录如下：
 - `plugin` (17 files)
 - `install-github-app` (14 files)
 - `clear` (4 files)
@@ -102,7 +102,7 @@
 - `mcp`
 - `mcpServerApproval.tsx`
 - `mockRateLimits.ts`
-- 从恢复树分布看，`src/components`、`src/tools`、`src/services` 是 CLI 主逻辑的三条主干：React/Ink 视图层、可调用工具层、后台服务层。
+- 从当前文件分布看，`src/components`、`src/tools`、`src/services` 是 CLI 主逻辑的三条主干：React/Ink 视图层、可调用工具层、后台服务层。
 
 ## 关键外部能力边界
 ### Git
@@ -145,6 +145,6 @@
 
 ## 未恢复 / 外部依赖边界
 - 默认只恢复包自身源码和少量白名单依赖；以下依赖源码仍在 sourcemap 中出现但本次未落盘： `@alcalzone/ansi-tokenize`, `@ant/claude-for-chrome-mcp`, `@ant/computer-use-input`, `@ant/computer-use-mcp`, `@ant/computer-use-swift`, `@anthropic-ai/bedrock-sdk`, `@anthropic-ai/foundry-sdk`, `@anthropic-ai/mcpb`, `@anthropic-ai/sandbox-runtime`, `@anthropic-ai/sdk`, `@anthropic-ai/vertex-sdk`, `@aws-crypto/crc32`, `@aws-crypto/sha256-js`, `@aws-crypto/util`, `@aws-sdk/client-bedrock`, `@aws-sdk/client-bedrock-runtime`, `@aws-sdk/client-cognito-identity`, `@aws-sdk/client-sso`, `@aws-sdk/client-sts`, `@aws-sdk/core`
-- `bun:bundle`、Node 内建模块、动态 import 的运行时分支仍然是“分析边界”，恢复树不能直接视为可运行项目。
-- 恢复结果保留了原始 `src/` 层级与大量 `.ts/.tsx` 文件，但未重建原作者的 tsconfig、bundler 宏、构建别名和发布流水线。
+- `bun:bundle`、Node 内建模块、动态 import 的运行时分支仍然是“分析边界”，当前文件集不能直接视为可运行项目。
+- 当前文件集保留了原始 `src/` 层级与大量 `.ts/.tsx` 文件，但未重建原作者的 tsconfig、bundler 宏、构建别名和发布流水线。
 - `manifest/sources.json` 是后续做命令索引、调用图、敏感能力检索的稳定入口，不必反复重新解析 `cli.js.map`。
