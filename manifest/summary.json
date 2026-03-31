@@ -1,0 +1,56 @@
+{
+  "package": "@anthropic-ai/claude-code@2.1.88",
+  "generatedAt": "2026-03-31T09:49:45.888Z",
+  "outputRoot": "/Users/y-bi/cryptonerdcn/cc_2188/analysis/claude-code-2.1.88",
+  "whitelist": [
+    "@commander-js/extra-typings",
+    "chalk",
+    "lodash-es"
+  ],
+  "stats": {
+    "totalSources": 4756,
+    "ownSources": 1902,
+    "writtenSources": 2134,
+    "ownWrittenSources": 1902,
+    "dependencySourcesSeen": 2850,
+    "dependencySourcesWritten": 232,
+    "whitelistedDependenciesWritten": [
+      "@commander-js/extra-typings",
+      "chalk",
+      "lodash-es"
+    ]
+  },
+  "anchors": [
+    "../src/entrypoints/cli.tsx",
+    "../src/main.tsx",
+    "../src/entrypoints/init.ts",
+    "../src/context.ts"
+  ],
+  "restoredSample": [
+    "restored/src/assistant/sessionHistory.ts",
+    "restored/src/bootstrap/state.ts",
+    "restored/src/bridge/bridgeApi.ts",
+    "restored/src/bridge/bridgeConfig.ts",
+    "restored/src/bridge/bridgeDebug.ts",
+    "restored/src/bridge/bridgeEnabled.ts",
+    "restored/src/bridge/bridgeMain.ts",
+    "restored/src/bridge/bridgeMessaging.ts",
+    "restored/src/bridge/bridgePermissionCallbacks.ts",
+    "restored/src/bridge/bridgePointer.ts",
+    "restored/src/bridge/bridgeStatusUtil.ts",
+    "restored/src/bridge/bridgeUI.ts",
+    "restored/src/bridge/capacityWake.ts",
+    "restored/src/bridge/codeSessionApi.ts",
+    "restored/src/bridge/createSession.ts",
+    "restored/src/bridge/debugUtils.ts",
+    "restored/src/bridge/envLessBridgeConfig.ts",
+    "restored/src/bridge/flushGate.ts",
+    "restored/src/bridge/inboundAttachments.ts",
+    "restored/src/bridge/inboundMessages.ts",
+    "restored/src/bridge/initReplBridge.ts",
+    "restored/src/bridge/jwtUtils.ts",
+    "restored/src/bridge/pollConfig.ts",
+    "restored/src/bridge/pollConfigDefaults.ts",
+    "restored/src/bridge/remoteBridgeCore.ts"
+  ]
+}
